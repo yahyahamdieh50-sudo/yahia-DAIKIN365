@@ -1,0 +1,6 @@
+{
+  "name": "Daikin Project Execution Control System",
+  "description": "Enterprise Daikin Project Management System with strict access control, HVAC equipment tracking, QR public view, PDF reporting, activity audit logs, and commissioning dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
